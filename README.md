@@ -107,6 +107,7 @@
 ### Websites
 | Website | Description |
 | ------------- | ------------- |
+|[Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) | Free guide to JavaScript Number precision loss in JSON, raw numeric tokens and safe identifier representations. |
 |[Introduction to JavaScript](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-javascript/) | JavaScript is a high-level programming language that all modern web browsers support. It is also one of the core technologies of the web, along with HTML and CSS that you may have learned previously. This section will cover basic JavaScript programming concepts, which range from variables and arithmetic to objects and loops. |[JavaScript Tutorial - W3Schools](https://www.w3schools.com/js/DEFAULT.asp) | The programming language for the Site is JavaScript. It is easy to learn JavaScript. From basic to advanced, this tutorial will teach you JavaScript step-by-step. |[JavaScript from basic to advance](https://www.tutorialspoint.com/javascript/index.htm) | JavaScript is a lightweight programming language that has been translated. It is designed for network-centric applications to be developed. It is complementary to Java and is integrated. Since it is combined with HTML, JavaScript is very simple to implement. It is cross-platform and accessible.|
 
 ### E-Books
